@@ -1,0 +1,40 @@
+{
+  "skills": {
+    "anti-prose-slop": {
+      "computedHash": "ba852edaa299782c8cc424c763658c87950caaca4dffd92baac89d1a5e805cf0",
+      "source": "proseify.xyz",
+      "sourceType": "well-known",
+      "sourceUrl": "https://proseify.xyz/",
+      "wellKnownDigest": "sha256:bec5094b3d68fcf35afe3ae9233ab6d82e3915cc8ab15d950e49ab3a26db3f40"
+    },
+    "anti-prose-slop-legacy": {
+      "computedHash": "2e6cca8eac4b64b20055884ae6358f9d05bfd726bb0b644653f98a8e4ab2ddc0",
+      "source": "proseify.xyz",
+      "sourceType": "well-known",
+      "sourceUrl": "https://proseify.xyz/",
+      "wellKnownDigest": "sha256:1aab3bec5a8d2c74390cb1628c7af6e6b09dc53126b534fbaa4d858cb67c2d12"
+    },
+    "anti-ui-slop": {
+      "computedHash": "4593251485b960347511b6ac12bbdd8114fc17e723d1c226cca1b6284926a58c",
+      "source": "proseify.xyz",
+      "sourceType": "well-known",
+      "sourceUrl": "https://proseify.xyz/",
+      "wellKnownDigest": "sha256:a0f488ec4093cc1f7268d01e1b6ec67735bdb91d5b35232f8aed4eac0ca0c01b"
+    },
+    "penetration-testing-with-strix": {
+      "commit": "8215c77901eb6db6aa31aa719483460b0b9cf8a4",
+      "computedHash": "54ba2e5fabb69e319421fdf6c8bdbd43650b66d0ed592b920f57e60e25d9e809",
+      "skillPath": "skills/penetration-testing-with-strix/SKILL.md",
+      "source": "usestrix/strix",
+      "sourceType": "github"
+    },
+    "unslop": {
+      "commit": "ee0b0d82edfc0b352f78943a4703b7866d0f98e6",
+      "computedHash": "4bbcb6719a8f0f6f7fb46752e1c360791d7758a837708e300a06fc7d6907938c",
+      "skillPath": "harness/pstack/claude-code/skills/unslop/SKILL.md",
+      "source": "cursor/plugins",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

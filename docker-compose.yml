@@ -1,0 +1,20 @@
+services:
+  pdf-buddy:
+    build: .
+    image: pdf-buddy:latest
+    container_name: pdf-buddy
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+    env_file:
+      - backend/.env
+    environment:
+      AUTH_MODE: password
+      DATA_DIR: /data
+      TESSERACT_CMD: /usr/bin/tesseract
+      CORS_ORIGINS: ""
+    volumes:
+      - pdfbuddy-data:/data
+
+volumes:
+  pdfbuddy-data:
