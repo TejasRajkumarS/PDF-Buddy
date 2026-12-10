@@ -43,12 +43,12 @@ The guiding rule is simple: **when the documents do not contain enough evidence,
 <table>
   <tr>
     <td width="50%" align="center">
-      <img src="assets/screenshots/chat.svg" alt="Chat screenshot placeholder" width="100%"><br>
+      <img src="assets/screenshots/chat-viewer.svg" alt="Chat screenshot placeholder" width="100%"><br>
       <strong>Chat</strong><br>
       <sub>Grounded responses, citations, and source chips.</sub>
     </td>
     <td width="50%" align="center">
-      <img src="assets/screenshots/library.svg" alt="Library screenshot placeholder" width="100%"><br>
+      <img src="assets/screenshots/library-viewer.svg" alt="Library screenshot placeholder" width="100%"><br>
       <strong>Document library</strong><br>
       <sub>Collections, supported files, and indexing progress.</sub>
     </td>
@@ -60,7 +60,7 @@ The guiding rule is simple: **when the documents do not contain enough evidence,
       <sub>Jump from an answer to its cited source page.</sub>
     </td>
     <td width="50%" align="center">
-      <img src="assets/screenshots/settings.svg" alt="Settings screenshot placeholder" width="100%"><br>
+      <img src="assets/screenshots/setting-viewer.svg" alt="Settings screenshot placeholder" width="100%"><br>
       <strong>Settings</strong><br>
       <sub>Provider, models, chunking, sources, and reranking.</sub>
     </td>
