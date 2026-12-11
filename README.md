@@ -67,9 +67,6 @@ The guiding rule is simple: **when the documents do not contain enough evidence,
   </tr>
 </table>
 
-### Replacing a placeholder
-
-Save a real screenshot in `assets/screenshots/` and update the corresponding image path in this section. For example, change `chat.svg` to `chat.png`. The existing placeholder files are 16:9 SVGs sized at 1280 × 720 and can be replaced without changing the table layout.
 
 ## How it works
 
